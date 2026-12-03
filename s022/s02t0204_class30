@@ -79,6 +79,9 @@ def main():
     my_list.append("Sugar")
     my_list.append("Eggs")
 
+    # Borrando el primer nodo de la lista
+    my_list.delete_first_node()
+
     my_list.print_list()
 
     print("\n--- Insertando dato intermedio ---")
@@ -89,9 +92,9 @@ def main():
     for data in ["salt", "pepper", "sugar"]:
         found_value = my_list.search(data)
         if found_value:
-            print(f"✅ Valor encontrado: {found_value}")
+            print(f"Valor encontrado: {found_value}")
         else:
-            print(f"❌ Valor no encontrado: {data}")
+            print(f"Valor no encontrado: {data}")
 
 
 if __name__ == "__main__":
