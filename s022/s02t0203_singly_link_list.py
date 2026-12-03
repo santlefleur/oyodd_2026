@@ -189,7 +189,7 @@ def main():
       if found_value:
           print(f"Valor encontrado: {found_value}")
       else:
-          print(fValor no encontrado: {data}")
+          print(f"Valor no encontrado: {data}")
 
 # Evaluo el valor de __name__
 if __name__ == "__main__":
